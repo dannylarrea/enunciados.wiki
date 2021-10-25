@@ -2,7 +2,7 @@
 
    - puedes crear uno tu mismo:
      - añadiendo README file :white_check_mark:
-     - o sincronizando un repositorio de tu ordenador personal con un repositorio sin inicializar de GitHub (sin añadir README file)
+     - o sincronizando un directorio de tu ordenador personal con un repositorio sin inicializar de GitHub (sin añadir README file)
    - puedes trabajar como colaborador en el repositorio de alguien más y contribuir a este
 
 
