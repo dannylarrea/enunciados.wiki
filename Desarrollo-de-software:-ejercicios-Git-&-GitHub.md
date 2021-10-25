@@ -5,6 +5,7 @@
      - o sincronizando un repositorio de tu ordenador personal con un repositorio sin inicializar de GitHub (sin añadir README file)
    - puedes trabajar como colaborador en el repositorio de alguien más y contribuir a este
 
+
 **Ejercicio 1:**
 
 Digamos que tienes una carpeta en tu computadora donde se encuentra tu código y quieres ponerlo en GitHub para poder usar control de versiones de manera remota.
@@ -47,6 +48,12 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 ----
 
 Busca una pareja y escoge quién será el programador 1 y el programador 2. **Programador 1** desarrollará el front-end de la aplicación (html y css) mientras que **programador 2** desarrollará la estructura de ficheros y directorios y el back-end de la aplicación (js).
+
+**[Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)**
+
+En la rama `main` usa una regla de protección, ha de tener la siguiente configuración:
+
+* Requerir que las ramas estén actualizadas antes de fusionarlas
 
 El orden de despliegue en GitHub será:
 
@@ -186,6 +193,13 @@ La aplicación a desarrollar debe de ser una de las que aparecen en la siguiente
 * [Modal Box 2](https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2)
 
 * [Modal Box 3](https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal_bottom)
+
+**[Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)**
+
+En la rama `main` usa una regla de protección, ha de tener la siguiente configuración:
+
+* Requerir revisiones de solicitudes de cambios antes de fusionar
+* Revisiones de aprobación requeridas: 2
 
 El orden de despliegue en GitHub será:
 
