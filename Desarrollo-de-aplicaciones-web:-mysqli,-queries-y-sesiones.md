@@ -663,17 +663,17 @@ foreach ($libros as $libro) {
 
 **Actividad 5. (rama `filtros`)** En ebooks.php se ha de poder filtrar libros (ebooks) por autor y país (**los valores del campo país se han de sacar de la base de datos**).
 
-![form1](https://github.com/dannylarrea/reread-to-php/blob/main/form_1.png)
+![form1](https://github.com/dannylarrea/enunciados/blob/main/resources/form_1.png)
 
 **Actividad 6. (rama `session`)** En index.php, ebooks.php y libros.php se ha añadir un enlace `Iniciar sesión` que provoque una redirección a login.html.
 
 **Actividad 7. (rama `session`)** En login.html añadir una validación JS tal que:
 
-![form1](https://github.com/dannylarrea/enunciados/blob/main/form_4.png)
+![form1](https://github.com/dannylarrea/enunciados/blob/main/resources/form_4.png)
 
-![form1](https://github.com/dannylarrea/enunciados/blob/main/form_5.png)
+![form1](https://github.com/dannylarrea/enunciados/blob/main/resources/form_5.png)
 
-![form1](https://github.com/dannylarrea/enunciados/blob/main/form_6.png)
+![form1](https://github.com/dannylarrea/enunciados/blob/main/resources/form_6.png)
 
 > Nota: usar innerHTML para incrustar el mensaje de error en el bloque `<div id="mensaje"></div>` del fichero login.html
 
@@ -681,4 +681,4 @@ foreach ($libros as $libro) {
 * campo no informado (= no relleno) pasará a tener su propiedad *color de borde* igual a rojo: `campo.style.borderColor= "red"`
 * campo informado se quedará con su color por defecto: `#4CAF50`
 
-![form1](https://github.com/dannylarrea/enunciados/blob/main/form_3.png)
+![form3](https://github.com/dannylarrea/enunciados/blob/main/resources/form_3.png)
