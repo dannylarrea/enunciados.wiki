@@ -49,7 +49,7 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 Busca una pareja y escoge quién será el programador 1 y el programador 2. **Programador 1** desarrollará el front-end de la aplicación (html y css) mientras que **programador 2** desarrollará la estructura de ficheros y directorios y el back-end de la aplicación (js).
 
-1. **[Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)**
+1. [Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)
 
    En la rama `main` usa una regla de protección, ha de tener la siguiente configuración:
 
@@ -190,7 +190,7 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 Busca una pareja distinta a la del ejercicio anterior y escoge quién será el programador 1 y el programador 2. **Programador 2** desarrollará el front-end de la aplicación (html y css) mientras que **programador 1** desarrollará la estructura de ficheros y directorios y el back-end de la aplicación (js).
 
-1. **[Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)**
+1. [Regla de protección de rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)
 
    En la rama `main` usa una regla de protección, ha de tener la siguiente configuración:
 
