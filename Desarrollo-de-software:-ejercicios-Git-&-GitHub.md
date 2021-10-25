@@ -20,7 +20,7 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 :arrows_counterclockwise: Flujo de trabajo colaborativo
 
-![flujoColaborativo](https://github.com/dannylarrea/curso-2021-2022/blob/main/resources/Flujo%20colaborativo%20GitGitHub.drawio.svg)
+![flujoColaborativo](https://github.com/dannylarrea/enunciados/blob/main/resources/flujo%20colaborativo%20GitGitHub.drawio.svg)
 
 > Ejemplo de flujo con 2 desarrolladores: **A** y **B**
 
@@ -151,7 +151,7 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 :arrows_counterclockwise: Flujo de trabajo colaborativo
 
-![flujoColaborativo](https://github.com/dannylarrea/curso-2021-2022/blob/main/resources/Flujo%20colaborativo%20GitGitHub.drawio.svg)
+![flujoColaborativo](https://github.com/dannylarrea/enunciados/blob/main/resources/flujo%20colaborativo%20GitGitHub.drawio.svg)
 
 > Ejemplo de flujo con 2 desarrolladores: **A** y **B**
 
