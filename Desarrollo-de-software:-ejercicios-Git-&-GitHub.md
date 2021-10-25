@@ -23,27 +23,27 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 > ![flujoColaborativo](https://github.com/dannylarrea/enunciados/blob/main/resources/flujo%20colaborativo%20GitGitHub.drawio.svg)
 
-> Ejemplo de flujo con 2 desarrolladores: **A** y **B**
+> > Ejemplo de flujo con 2 desarrolladores: **A** y **B**
 
-> (1) en local cada desarrollador clona el repositorio de GitHub que se utilizará para el proyecto
+> > (1) en local cada desarrollador clona el repositorio de GitHub que se utilizará para el proyecto
 
-> (2) en local cada desarrollador crea una nueva rama: `dev1`, `dev2`
+> > (2) en local cada desarrollador crea una nueva rama: `dev1`, `dev2`
 
-> (3) después de desarrollar **A** quiere subir una versión estable de su tarea: sube los nuevos commits de su rama local `dev1` a GitHub
+> > (3) después de desarrollar **A** quiere subir una versión estable de su tarea: sube los nuevos commits de su rama local `dev1` a GitHub
 
-> (4) en GitHub se crea un **Pull Requests** para fusionar el contenido de una rama en otra: `dev1 -> main`
+> > (4) en GitHub se crea un **Pull Requests** para fusionar el contenido de una rama en otra: `dev1 -> main`
 
-> (5) en GitHub se elimina la rama de desarrollo utilizada (~~`dev1`~~)
+> > (5) en GitHub se elimina la rama de desarrollo utilizada (~~`dev1`~~)
 
-> (6) en local cada desarrollador actualiza la rama `main` con el contenido remoto
+> > (6) en local cada desarrollador actualiza la rama `main` con el contenido remoto
 
-> (7) en local **A** elimina la rama de desarrollo (~~`dev1`~~)
+> > (7) en local **A** elimina la rama de desarrollo (~~`dev1`~~)
 
-> (8) en local **B** fusiona su rama de desarrollo con el contenido actualizado de `main`: `main -> dev2`
+> > (8) en local **B** fusiona su rama de desarrollo con el contenido actualizado de `main`: `main -> dev2`
 
-> **Volver a repetir el proceso**
+> > **Volver a repetir el proceso**
 
-> (2) en local **A** crea una nueva rama de desarrollo...
+> > (2) en local **A** crea una nueva rama de desarrollo...
 
 ----
 
@@ -164,27 +164,27 @@ Siguiendo el flujo de trabajo colaborativo que hemos visto en clases...
 
 > ![flujoColaborativo](https://github.com/dannylarrea/enunciados/blob/main/resources/flujo%20colaborativo%20GitGitHub.drawio.svg)
 
-> Ejemplo de flujo con 2 desarrolladores: **A** y **B**
+> > Ejemplo de flujo con 2 desarrolladores: **A** y **B**
 
-> (1) en local cada desarrollador clona el repositorio de GitHub que se utilizará para el proyecto
+> > (1) en local cada desarrollador clona el repositorio de GitHub que se utilizará para el proyecto
 
-> (2) en local cada desarrollador crea una nueva rama: `dev1`, `dev2`
+> > (2) en local cada desarrollador crea una nueva rama: `dev1`, `dev2`
 
-> (3) después de desarrollar **A** quiere subir una versión estable de su tarea: sube los nuevos commits de su rama local `dev1` a GitHub
+> > (3) después de desarrollar **A** quiere subir una versión estable de su tarea: sube los nuevos commits de su rama local `dev1` a GitHub
 
-> (4) en GitHub se crea un **Pull Requests** para fusionar el contenido de una rama en otra: `dev1 -> main`
+> > (4) en GitHub se crea un **Pull Requests** para fusionar el contenido de una rama en otra: `dev1 -> main`
 
-> (5) en GitHub se elimina la rama de desarrollo utilizada (~~`dev1`~~)
+> > (5) en GitHub se elimina la rama de desarrollo utilizada (~~`dev1`~~)
 
-> (6) en local cada desarrollador actualiza la rama `main` con el contenido remoto
+> > (6) en local cada desarrollador actualiza la rama `main` con el contenido remoto
 
-> (7) en local **A** elimina la rama de desarrollo (~~`dev1`~~)
+> > (7) en local **A** elimina la rama de desarrollo (~~`dev1`~~)
 
-> (8) en local **B** fusiona su rama de desarrollo con el contenido actualizado de `main`: `main -> dev2`
+> > (8) en local **B** fusiona su rama de desarrollo con el contenido actualizado de `main`: `main -> dev2`
 
-> **Volver a repetir el proceso**
+> > **Volver a repetir el proceso**
 
-> (2) en local **A** crea una nueva rama de desarrollo...
+> > (2) en local **A** crea una nueva rama de desarrollo...
 
 ----
 
