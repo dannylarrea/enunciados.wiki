@@ -20,3 +20,5 @@ Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
    opció 2. comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
 3. Donada una frase, comptar el nombre de vocals que hi apareixen.
 4. Donada una frase, dir quina és la primera vocal que hi apareix.
+
+1. Realitza un exercici semblant als darrers i donali al teu company per que pugui realitzar el teu repte.
