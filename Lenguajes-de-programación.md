@@ -17,9 +17,10 @@
 
 1. Donada una frase, demanar a l’usuari un nombre (1 o 2) corresponent a una acció a realitzar:
 
-   **1.** comptar el nombre de caràcters que hi apareixen des del principi.
-
-   **2.** comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+   ```
+   1. comptar el nombre de caràcters que hi apareixen des del principi.
+   2. comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+   ```
 
    Si l'usuari introdueix un nombre diferent d'1 o 2, el programa ha de tornar a demanar un nombre fins que l'usuari introdueixi una de les dues opcions.
 
