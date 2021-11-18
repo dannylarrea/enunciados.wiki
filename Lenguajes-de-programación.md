@@ -22,7 +22,7 @@
    2. comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
    ```
 
-   Si l'usuari introdueix un nombre diferent d'1 o 2, el programa ha de tornar a demanar un nombre fins que l'usuari introdueixi una de les dues opcions.
+   Si l'usuari introdueix un nombre diferent d'1 o 2 el programa ha de tornar a demanar un nombre fins que l'usuari introdueixi una de les dues opcions.
 
 1. Donada una frase, comptar el nombre de vocals que hi apareixen.
 1. Donada una frase, dir quina és la primera vocal que hi apareix.
