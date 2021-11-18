@@ -1,4 +1,5 @@
-Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
+**Python Tutorial w3schools:** https://www.w3schools.com/python/default.asp
+**Java Tutorial w3schools:** https://www.w3schools.com/java/default.asp
 
 1. Donada una frase, comptar el nombre d’aparicions de la lletra `a`.
 1. Donada una frase i un caràcter, comptar el nombre d’aparicions de la lletra demanada.
