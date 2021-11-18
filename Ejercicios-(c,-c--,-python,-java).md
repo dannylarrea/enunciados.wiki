@@ -1,7 +1,7 @@
 Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
 
 1. Donada una frase, comptar el nombre d’aparicions de la lletra `a`.
-1. Donada una frase y una lletra, comptar el nombre d’aparicions de la lletra demanada.
+1. Donada una frase y un caràcter, comptar el nombre d’aparicions de la lletra demanada.
     ```
     // exemple de sortida
     Dame una frase: danny larrea
