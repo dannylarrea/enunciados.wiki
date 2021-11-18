@@ -10,16 +10,16 @@
     r aparece 2 veces
     ```
 
-2. Donada una frase, comptar el nombre de caràcters que hi apareixen des del principi.
+1. Donada una frase, comptar el nombre de caràcters que hi apareixen des del principi.
 
-2. Donada una frase, comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+1. Donada una frase, comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
 
-2. Donada una frase, demanar a l’usuari quina acció vol realitzar:
+1. Donada una frase, demanar a l’usuari quina acció vol realitzar:
 
-   opció 1. comptar el nombre de caràcters que hi apareixen des del principi.
+   **opció 1.** comptar el nombre de caràcters que hi apareixen des del principi.
 
-   opció 2. comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
-3. Donada una frase, comptar el nombre de vocals que hi apareixen.
-4. Donada una frase, dir quina és la primera vocal que hi apareix.
+   **opció 2.** comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+1. Donada una frase, comptar el nombre de vocals que hi apareixen.
+1. Donada una frase, dir quina és la primera vocal que hi apareix.
 
 1. Realitza un repte (exercici complex) semblant als darrers i dona-li l’enunciat al teu company perquè pugui realitzar el teu repte.
