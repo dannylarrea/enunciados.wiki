@@ -13,7 +13,7 @@ Estilos y lógica que se utilizarán en el desarrollo de la app:
 > Enlace de referencia:
 >  - https://developer.mozilla.org/es/docs/Web/API/GlobalEventHandlers/onload
 
-**Ejercicio 2.** Crear una función `saludo` tal que, dependiendo de la hora actual:
+**Ejercicio 2.** Crear una función `saludo` tal que, dependiendo de la hora actual, realize los siguientes cambios en el documento html:
 
   - obtenga un elemento h1 con id "saludo" y muestre dentro de él la frase ¡Buenos días! o ¡Buenas noches! y
   - cambie el color de fondo del documento html (obtener el elemento body) a rgb(238, 107, 47) (de día) y #3E3730 (de noche).
@@ -37,7 +37,7 @@ window.onload = function() {
 >   - https://www.w3schools.com/js/js_date_methods.asp
 >   - https://www.w3schools.com/jsref/prop_style_backgroundcolor.asp
 
-**Ejercicio 3.** Crear una función `getListRandom` que admita tres variables `(n, min, max)` y retorne una lista (array) de números aleatorios no repetidos. La función llamará a la función `getRndInteger(min, max)` para obtener números aleatorios entre el mínimo y el máximo indicados (incluidos ambos) y utilizará estos números para crear la lista que ha de devolver.
+**Ejercicio 3.** Crear una función `getListRandom` que admita tres variables `(n, min, max)` y **retorne** una lista (array) de números aleatorios no repetidos. La función llamará a la función `getRndInteger(min, max)` para obtener números aleatorios entre el mínimo y el máximo indicados (incluidos ambos) y utilizará estos números para crear la lista que ha de devolver.
 ```JS
 // This JavaScript function always returns a random number between min and max (both included):
 function getRndInteger(min, max) {
@@ -57,8 +57,14 @@ window.onload = function() {
 // ejemplo de console.log devuelto:
 [2, 10, 9, 6, 4, 1, 3, 8, 5, 7]
 ```
+> Enlace de referencia:
+>   - https://www.w3schools.com/js/js_random.asp
 
-**Ejercicio 4.** Crear una función `buttonOpacity` que obtenga una imagen y cambie su opacidad (propiedad css `opacity`) a `0.5` o `1`. La función ha de implementar un condicional que permita comprobar si la opacidad es igual a `0.5`, si lo es cambia la opacidad a `1`, en cualquier otro caso la cambia a `0.5`.
+**Ejercicio 4.** Crear una función `buttonOpacity` que realize los siguientes cambios en el documento html:
+
+  - obtenga una imagen y cambie su opacidad (propiedad css `opacity`) a `0.5` o `1`.
+
+La función ha de implementar un condicional que permita comprobar si la opacidad es igual a `0.5`, si lo es cambia la opacidad a `1`, en cualquier otro caso la cambia a `0.5`.
 
 Para comprobar el funcionamiento de la función creada se ha de utilizar el evento `onclic` en una imagen añadida al documento html (p. ej. la pokeball).
 
