@@ -1,3 +1,5 @@
+Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
+
 1. Donada una frase acabada en punt, comptar el nombre d’aparicions de la lletra `a`.
 2. Donada una frase acabada en punt, comptar el nombre de caràcters que hi apareixen:
    - des del principi
