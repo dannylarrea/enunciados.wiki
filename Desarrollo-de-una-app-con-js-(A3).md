@@ -86,7 +86,7 @@ function listRandom() {
   - la función `galleryRandom` definirá variables `min`, `max`, `images` y `listRnd`, donde:
     - si la imagen más pequeña que se utiliza es **IMG_1.PNG** => `min` valdrá 1
     - si la imagen más grande que se utiliza es **IMG_10.PNG** => `max` valdrá 10
-    - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `[getElementsByClassName("example")](https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp)`, `[https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp](getElementsByTagName("img"))`, etc. para recuperar las imágenes del documento html)
+    - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `getElementsByClassName("example")`, `getElementsByTagName("img")`, etc. para recuperar las imágenes del documento html)
     - la variable `listRnd` será una lista (array) de números aleatorios no repetidos: `let listRnd = getListRandom(n, min, max)` (ejercicio 3).
   y, por cada elemento imagen recuperado, se asignará una nueva ruta (`src`) con el método `setAttribute`:
   ```js
