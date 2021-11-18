@@ -8,7 +8,7 @@ Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
     Dame una letra: r
     r aparece 2 veces
     ```
-2. Donada una frase acabada, comptar el nombre de caràcters que hi apareixen:
+2. Donada una frase, comptar el nombre de caràcters que hi apareixen:
    - des del principi
    - a partir d'un caràcter donat
 3. Donada una frase, comptar el nombre de vocals que hi apareixen.
