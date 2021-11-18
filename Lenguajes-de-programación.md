@@ -26,5 +26,3 @@
 
 1. Donada una frase, comptar el nombre de vocals que hi apareixen.
 1. Donada una frase, dir quina és la primera vocal que hi apareix.
-
-1. Realitza un repte (exercici complex) semblant als darrers i dona-li l’enunciat al teu company perquè pugui realitzar el teu repte.
