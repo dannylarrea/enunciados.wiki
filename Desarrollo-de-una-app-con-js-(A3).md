@@ -73,7 +73,7 @@ Para comprobar el funcionamiento de la función creada se ha de utilizar el even
 
 **Ejercicio 5.** Asociar el evento `onclic` a la imagen de la pokeball relacionada al front-end hecho en clase:
 
-
+![pokeproject](https://github.com/dannylarrea/enunciados/blob/main/resources/pokeprojectJS.png)
 
 de manera que al clicar la imagen se llame a la función `listRandom`:
 
