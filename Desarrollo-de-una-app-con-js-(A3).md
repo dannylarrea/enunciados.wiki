@@ -71,7 +71,11 @@ Para comprobar el funcionamiento de la función creada se ha de utilizar el even
 > Enlace de referencia:
 >   - https://www.w3schools.com/jsref/prop_style_opacity.asp
 
-**Ejercicio 5.** Asociar el evento `onclic` a la imagen de la pokeball de manera que al clicar la imagen se llame a la función `listRandom`:
+**Ejercicio 5.** Asociar el evento `onclic` a la imagen de la pokeball relacionada al front-end hecho en clase:
+
+
+
+de manera que al clicar la imagen se llame a la función `listRandom`:
 
 ```js
 function listRandom() {
@@ -100,14 +104,7 @@ function listRandom() {
   }
   ```
 
-
- se ha de llamar a uCrear una función `buttonOpacity` que realize los siguientes cambios en el documento html:
-
-  - obtenga una imagen y cambie su opacidad (propiedad css `opacity`) a `0.5` o `1`.
-
-La función ha de implementar un condicional que permita comprobar si la opacidad es igual a `0.5`, si lo es cambia la opacidad a `1`, en cualquier otro caso la cambia a `0.5`.
-
-Para comprobar el funcionamiento de la función creada se ha de utilizar el evento `onclic` en una imagen añadida al documento html (p. ej. la pokeball).
-
-> Enlace de referencia:
->   - https://www.w3schools.com/jsref/prop_style_opacity.asp
+> Enlaces de referencia:
+>   - https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp
+>   - https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
+>   - https://www.w3schools.com/jsref/met_element_setattribute.asp
