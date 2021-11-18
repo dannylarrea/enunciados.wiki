@@ -8,10 +8,13 @@ Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
     Dame una letra: r
     r aparece 2 veces
     ```
-2. Donada una frase, comptar el nombre de caràcters que hi apareixen:
-   - des del principi
-   - a partir d'un caràcter donat
+
+2. Donada una frase, comptar el nombre de caràcters que hi apareixen des del principi.
+
+2. Donada una frase, comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+
+2. Donada una frase, demanar a l’usuari quina acció vol realitzar:
+   opció 1. comptar el nombre de caràcters que hi apareixen des del principi.
+   opció 2. comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
 3. Donada una frase, comptar el nombre de vocals que hi apareixen.
 4. Donada una frase, dir quina és la primera vocal que hi apareix.
-5. Donada una sèrie d’enters acabada en 0, calcular la seva mitjana aritmètica.
-6. Realitzar un algorisme que calculi els divisors d’un nombre donat.
