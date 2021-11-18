@@ -6,7 +6,7 @@ Estilos y lógica que se utilizarán en el desarrollo de la app:
 - `galleryRandom()` randomizar imagenes en la galería
 
 
-**Para cada ejercicio es necesario utilizar un documento html correctamente ligado a una hoja de js.**
+**Para cada ejercicio es necesario utilizar un documento html correctamente ligado a una hoja js.**
 
 **Ejercicio 1.** Utilizar `window.onload = function() { //code...}` para mostrar un alert con el mensaje "hello world".
 
@@ -61,6 +61,47 @@ window.onload = function() {
 >   - https://www.w3schools.com/js/js_random.asp
 
 **Ejercicio 4.** Crear una función `buttonOpacity` que realize los siguientes cambios en el documento html:
+
+  - obtenga una imagen del documento y cambie su opacidad (propiedad css `opacity`) a `0.5` o `1`.
+
+La función ha de implementar un condicional que permita comprobar si la opacidad es igual a `0.5`, si lo es cambiará la opacidad a `1`, en cualquier otro caso la cambiará a `0.5`.
+
+Para comprobar el funcionamiento de la función creada se ha de utilizar el evento `onclic` en una imagen del documento html (p. ej. la imagen de la pokeball).
+
+> Enlace de referencia:
+>   - https://www.w3schools.com/jsref/prop_style_opacity.asp
+
+**Ejercicio 5.** Asociar el evento `onclic` a la imagen de la pokeball de manera que al clicar la imagen se llame a la función `listRandom`:
+
+```js
+function listRandom() {
+    buttonOpacity();
+    galleryRandom();
+}
+```
+  - la función `buttonOpacity` realizará la lógica del ejercicio 4. No retornará nada, únicamente realizará cambios en el documento html
+  - la función galleryRandom definirá variables `min`, `max`, `images` y `listRnd`, donde:
+    - si la imagen más pequeña que se utiliza es **IMG_1.PNG** => `min` valdrá 1
+    - si la imagen más grande que se utiliza es **IMG_10.PNG** => `max` valdrá 10
+    - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `getElementsByClassName`, `getElementsByTagName`, etc. para recuperar las imágenes del documento html)
+    - la variable `listRnd` será una lista (array) de números aleatorios no repetidos: `let listRnd = getListRandom(n, min, max)` (ejercicio 3).
+  y, por cada elemento imagen recuperado, se asignará una nueva ruta (`src`) con el método `setAttribute`:
+  ```js
+  //Pseudocódigo de ejemplo
+  function galleryRandom() {
+    /* Definir variables 
+       min, max, images, listRnd
+    */
+
+
+    for (...) {
+        images[i].setAttribute("src", "./img/IMG_" + listRnd[i] + ".PNG");
+    }
+  }
+  ```
+
+
+ se ha de llamar a uCrear una función `buttonOpacity` que realize los siguientes cambios en el documento html:
 
   - obtenga una imagen y cambie su opacidad (propiedad css `opacity`) a `0.5` o `1`.
 
