@@ -89,20 +89,19 @@ function listRandom() {
     - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `getElementsByClassName("example")`, `getElementsByTagName("img")`, etc. para recuperar las imágenes del documento html)
     - la variable `listRnd` será una lista (array) de números aleatorios no repetidos: `let listRnd = getListRandom(n, min, max)` (ejercicio 3).
   y, por cada elemento imagen recuperado, se asignará una nueva ruta (`src`) con el método `setAttribute`:
-  ```js
-  //Pseudocódigo de ejemplo
-  function galleryRandom() {
-    /* Definir variables 
-       min, max, images, listRnd
-    */
+    ```js
+    //Pseudocódigo de ejemplo
+    function galleryRandom() {
+        /* Definir variables 
+        min, max, images, listRnd
+        */
 
 
-    for (...) {
-        images[i].setAttribute("src", "./img/IMG_" + listRnd[i] + ".PNG");
+        for (...) {
+            images[i].setAttribute("src", "./img/IMG_" + listRnd[i] + ".PNG");
+        }
     }
-  }
-  ```
-
+    ```
 > Enlaces de referencia:
 >   - https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp
 >   - https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
