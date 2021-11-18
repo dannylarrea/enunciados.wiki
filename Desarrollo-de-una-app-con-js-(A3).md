@@ -2,9 +2,8 @@ Estilos y lógica que se utilizarán en el desarrollo de la app:
 - CSS - Horizontal Scroll Menu
 - Google font
 - Flex
-- Clic pokeball
-- `galleryRandom()` randomizar imagenes en la galería
-
+- onclic pokeball
+- `galleryRandom()` randomizar imágenes en la galería
 
 **Para cada ejercicio es necesario utilizar un documento html correctamente ligado a una hoja js.**
 
@@ -84,10 +83,10 @@ function listRandom() {
 }
 ```
   - la función `buttonOpacity` realizará la lógica del ejercicio 4. No retornará nada, únicamente realizará cambios en el documento html
-  - la función galleryRandom definirá variables `min`, `max`, `images` y `listRnd`, donde:
+  - la función `galleryRandom` definirá variables `min`, `max`, `images` y `listRnd`, donde:
     - si la imagen más pequeña que se utiliza es **IMG_1.PNG** => `min` valdrá 1
     - si la imagen más grande que se utiliza es **IMG_10.PNG** => `max` valdrá 10
-    - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `getElementsByClassName`, `getElementsByTagName`, etc. para recuperar las imágenes del documento html)
+    - la variable `images` será una lista que contendrá todas las imágenes asociadas a la galería excepto la pokeball (podéis utilizar los métodos `[getElementsByClassName("example")](https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp)`, `[https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp](getElementsByTagName("img"))`, etc. para recuperar las imágenes del documento html)
     - la variable `listRnd` será una lista (array) de números aleatorios no repetidos: `let listRnd = getListRandom(n, min, max)` (ejercicio 3).
   y, por cada elemento imagen recuperado, se asignará una nueva ruta (`src`) con el método `setAttribute`:
   ```js
