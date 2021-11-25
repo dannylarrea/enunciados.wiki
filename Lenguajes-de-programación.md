@@ -26,3 +26,13 @@
 
 1. Donada una frase, comptar el nombre de vocals que hi apareixen.
 1. Donada una frase, dir quina és la primera vocal que hi apareix.
+
+1. Donada una sèrie d’enters acabada en 0, calcular la seva mitjana aritmètica.
+
+1. Realitzar un algorisme que calculi els divisors d’un nombre donat.
+
+1. Escriure un algorisme que determini si un nombre enter positiu és primer o no. Si no es enter positiu el programa tornarà a demanar el nombre.
+
+1. Donada una frase, determinar si té més lletres 'b' que c.
+
+1. Donada una frase, comptar el nombre de paraules que comencen per 'a'.
