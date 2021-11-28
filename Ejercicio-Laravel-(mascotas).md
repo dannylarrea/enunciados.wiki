@@ -17,5 +17,5 @@ De manera individual:
 
 1. Rutas, vistas y lógica
 
-
+![pets](https://github.com/dannylarrea/enunciados/blob/main/resources/petsexercise_laravel.png)
 
