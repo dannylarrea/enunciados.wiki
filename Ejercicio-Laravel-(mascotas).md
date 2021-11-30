@@ -6,7 +6,7 @@ Temas:
 
 De manera individual:
 
-1. Se ha de crear la base de datos `laravel_pets` y la tabla `dogs` utilizando **migraciones**: 
+1. Se ha de crear manualmente la base de datos `laravel_pets` y utilizando **migraciones** la siguiente tabla: 
 
     **dogs**
     - id
