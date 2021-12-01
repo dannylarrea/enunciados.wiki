@@ -36,3 +36,38 @@
 1. Donada una frase, determinar si té més lletres 'b' que 'c'.
 
 1. Donada una frase, comptar el nombre de paraules que comencen per 'a'.
+
+----
+### Pescamines
+Volem implementar el joc del pescamines, basat en el clàssic joc inventat al 1989 per Robert Donner i que ha acompanyat al Windows entre les versions 3.1 i la 8.
+Per simplificar ho implementarem en mode consola, amb un tauler quadrat de nxn cel·les, on
+s’amagaran nm mines.
+El funcionament del programa ha de ser el següent:
+● Ens demanarà la mida n del tauler, un número d’1 a 26 (el tauler serà nxn). Ha de validar
+que la dada sigui correcta. Les files i columnes les numerarem amb lletres minúscules.
+● Ens demanarà el nombre de mines nm d’1 a nxn. Ha de validar que la dada sigui correcta.
+Distribuirà aleatòriament les mines pel tauler.
+● Ens anirà mostrant el tauler en l’estat actual i ens demanarà la cel·la a descobrir o a
+marcar/desmarcar com a mina, fins que descobrim totes les cel·les que no son mines o
+trobem una mina.
+Per indicar la cel·la farem servir la següent notació:
+o cf voldrà dir descobrir la cel·la cf (columna c, fila f)
+o cfm voldrà dir marcar o desmarcar com a mina la cel·la cf
+● En mostrar el tauler a cada cel·la mostrarà:
+o Un '.' si no està descoberta i no està marcada com a mina
+o Un '*' si està marcada com a mina
+o Un número de 0 a 8 si està descoberta (i no és mina)
+o Un '#' si és mina i està descoberta
+● Quan marquem una cel·la com a mina, si no estava marcada la marcarà, i si estava
+marcada la desmarcarà.
+● Quan descobrim una cel·la:
+o Si és una mina s’acaba el joc.
+o Si no és mina i hi ha alguna mina a les cel·les dels costats (8 cel·les si no està a
+cap vora) mostrarà el nombre de mines que hi ha ales cel·les que l’envolta.
+o Si hi ha zero mines al voltant, mostrarà 0. Si una cel·la té 0 mines al voltant sabem
+que no hi ha cap mina al voltant, i tranquil·lament podríem descobrir les cel·les del
+seu voltant. Aquesta estratègia el nostre programa l’aplicarà de forma automàtica.
+Si alguna del costat torna a tenir 0 mines veïnes tornarà a repetir l’estratègia.
+● Quan haguem descobert totes les cel·les sense mina s’acaba el joc.
+● Un cop acabada la partida mostrarà el tauler totalment descobert i informarà si ha estat per
+ensopegar una mina o per haver-ho descobert tot.
