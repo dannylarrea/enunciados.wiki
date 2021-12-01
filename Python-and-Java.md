@@ -1,6 +1,10 @@
-**Python Tutorial w3schools:** https://www.w3schools.com/python/default.asp
+<p align="center"><img src="https://github.com/dannylarrea/file-uploads-PHP/blob/main/resources/ejemplo_3.png" width="50%"><img src="https://github.com/dannylarrea/file-uploads-PHP/blob/main/resources/ejemplo_3.png" width="50%"></p>
 
-**Java Tutorial w3schools:** https://www.w3schools.com/java/default.asp
+
+**Recursos:**
+
+- Python Tutorial w3schools:** https://www.w3schools.com/python/default.asp
+- Java Tutorial w3schools:** https://www.w3schools.com/java/default.asp
 
 1. Donada una frase, comptar el nombre d’aparicions del caràcter a.
 1. Donada una frase i un caràcter, comptar el nombre d’aparicions de la lletra demanada.
