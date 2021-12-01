@@ -48,13 +48,13 @@
 
 1. Mitjançant una frase donada, implementar un menú que permeti a l'usuari saber:
 
-   a. quantes paraules de longitud mínima hi ha
+   **opció a**. quantes paraules de longitud mínima hi ha
 
-   b. quina és la longitud mitjana de les paraules
+   **opció b**. quina és la longitud mitjana de les paraules
 
-   c. quin % de paraules que comencen en a tenen tres o més lletres
+   **opció c**. quin % de paraules que comencen en `a` tenen tres o més lletres
 
-   d. quin % de paraules que tenen tres o més lletres comencen en a
+   **opció d**. quin % de paraules que tenen tres o més lletres comencen en `a`
 
 ----
 ## Pescamines (buscaminas)
