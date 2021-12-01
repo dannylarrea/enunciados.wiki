@@ -64,6 +64,8 @@ Per simplificar ho implementarem en mode consola, amb un tauler quadrat de nxn c
 
 **El funcionament ha de ser similar als següents 2 jocs de proves:**
 
+
+
 **Es demana:**
 
 Fer el programa i les classes Casella i Tauler. Casella representarà cada una de les cel·les del
@@ -71,7 +73,7 @@ tauler del pescamines i Tauler serà una taula de Casella.
 
 Per tal de fer-ho seguirem la següent estructura:
 
-1. Crear la classe Casella, en algun dels llenguatges que apareixen als criteris de correcció (eren c, c++ i java) amb els següents components (2 punts sobre 10 del problema):
+1. Crear la classe Casella amb els següents components:
 
    1. Atributs de la classe.
 
@@ -95,7 +97,7 @@ Per tal de fer-ho seguirem la següent estructura:
 
    1. Mètode toString: la representació gràfica d’una cel·la és '.' si no descoberta, '#' si és bomba, '*' i si està marcada com a mina i altrament el nombre de mines veïnes.
 
-2. Crear la classe Tauler, en algun dels llenguatges que apareixen als criteris de correcció (eren c, c++ i java), amb els següents components (5 punts sobre 10 del problema):
+2. Crear la classe Tauler, en algun dels llenguatges que apareixen als criteris de correcció (eren c, c++ i java), amb els següents components:
 
    1. Atributs de la classe.
 
@@ -123,4 +125,4 @@ estava marcada, i la desmarca si ja ho estava.
 com a mina.
    1. Mètode toString.
 
-3. Crea el pseudocodi del programa principal (3 punts sobre 10 del problema).
+3. Crea el pseudocodi del programa principal.
