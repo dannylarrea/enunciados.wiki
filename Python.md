@@ -41,8 +41,6 @@
 
 1. Donada una frase, comptar el nombre de paraules. Una paraula està separada de les altres per un o més blancs.
 
-1. Donada una frase, escriure un algorisme que determini el nombre de paraules que acaben en s.
-
 1. Donada una frase, eliminar-ne els espais en blanc inútils. Un blanc no és necessari quan va davant d'un altre o bé es troba al principi o al final de la frase.
 
 
