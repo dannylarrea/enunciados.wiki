@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/python-logo%402x.png" width="40%"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/java.jpeg" width="30%"></p>
+<p align="center"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/python.png" width="40%"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/java.jpeg" width="30%"></p>
 
 
 **Recursos:**
