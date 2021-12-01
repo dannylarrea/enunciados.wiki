@@ -56,6 +56,10 @@
 
    **opció d**. quin % de paraules que tenen tres o més lletres comencen en `a`
 
+1. Donada una frase, fer una llista sense repetició de totes les paraules de longitud 3.
+
+...
+
 ----
 ## Pescamines (buscaminas)
 
