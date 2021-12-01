@@ -65,6 +65,8 @@
 ...
 
 ----
+### Objectiu 1. POO
+
 **Pescamines (buscaminas)**
 
 Volem implementar el joc del pescamines, basat en el clàssic joc inventat al 1989 per Robert Donner i que ha acompanyat al Windows entre les versions 3.1 i la 8.
