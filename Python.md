@@ -45,6 +45,17 @@
 
 1. Donada una frase, eliminar-ne els espais en blanc inútils. Un blanc no és necessari quan va davant d'un altre o bé es troba al principi o al final de la frase.
 
+
+1. Mitjançant una frase donada, implementar un menú que permeti a l'usuari saber:
+
+   a. quantes paraules de longitud mínima hi ha
+
+   b. quina és la longitud mitjana de les paraules
+
+   c. quin % de paraules que comencen en a tenen tres o més lletres
+
+   d. quin % de paraules que tenen tres o més lletres comencen en a
+
 ----
 ## Pescamines (buscaminas)
 
