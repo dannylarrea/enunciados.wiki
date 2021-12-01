@@ -72,7 +72,7 @@ Per simplificar ho implementarem en mode consola, amb un tauler quadrat de nxn c
 
 El funcionament ha de ser similar als següents 2 jocs de proves:
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/ejemplo_buscaminas.png" width="60%"></a></p>
+<p align="center"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/ejemplo_buscaminas.png" width="60%"></p>
 
 Es demana:
 
