@@ -33,9 +33,15 @@
 
 1. Escriure un algorisme que determini si un nombre enter positiu és primer o no. Si no es enter positiu el programa tornarà a demanar el nombre.
 
-1. Donada una frase, determinar si té més lletres 'b' que 'c'.
+1. Donada una frase, determinar si té més lletres b que c.
 
-1. Donada una frase, comptar el nombre de paraules que comencen per 'a'.
+1. Donada una frase, comptar el nombre de paraules que comencen per a.
+
+1. Donada una sèrie d’enters acabada en 0, decidir si un valor donat pertany o no a la seqüència.
+
+1. Donada una frase, comptar el nombre de paraules. Una paraula està separada de les altres per un o més blancs.
+
+1. Donada una frase, escriure un algorisme que determini el nombre de paraules que acaben en s.
 
 ----
 ## Pescamines (buscaminas)
