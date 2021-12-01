@@ -38,7 +38,7 @@
 1. Donada una frase, comptar el nombre de paraules que comencen per 'a'.
 
 ----
-### Pescamines
+## Pescamines (buscaminas)
 
 Volem implementar el joc del pescamines, basat en el clàssic joc inventat al 1989 per Robert Donner i que ha acompanyat al Windows entre les versions 3.1 i la 8.
 
@@ -62,11 +62,11 @@ Per simplificar ho implementarem en mode consola, amb un tauler quadrat de nxn c
 - Quan haguem descobert totes les cel·les sense mina s’acaba el joc.
 - Un cop acabada la partida mostrarà el tauler totalment descobert i informarà si ha estat per ensopegar una mina o per haver-ho descobert tot.
 
-**El funcionament ha de ser similar als següents 2 jocs de proves:**
+El funcionament ha de ser similar als següents 2 jocs de proves:
 
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/ejemplo_buscaminas.png" width="60%"></a></p>
 
-
-**Es demana:**
+Es demana:
 
 Fer el programa i les classes Casella i Tauler. Casella representarà cada una de les cel·les del
 tauler del pescamines i Tauler serà una taula de Casella.
