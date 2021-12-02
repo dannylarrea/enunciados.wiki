@@ -3,8 +3,8 @@
 
 **Recursos:**
 
-- Python Tutorial w3schools:** https://www.w3schools.com/python/default.asp
-- Java Tutorial w3schools:** https://www.w3schools.com/java/default.asp
+- Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
+- Java Tutorial w3schools: https://www.w3schools.com/java/default.asp
 
 **Exercicis:**
 
