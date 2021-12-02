@@ -30,11 +30,6 @@ Extras:
 
 1. Si una mascota no tiene `photo` se ha de mostrar una imagen por defecto, por ejemplo:
 
-    | Nombre | Nacimiento | Foto identificativa |
-    | - | - | - |
-    | Spanky  | 2010-11-03  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"> |
-    | Mishifu  | 2020-09-01  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"> |
-    | Pizza dog  | 2005-01-29  | <img src="https://images.chicmagazine.com.mx/lpiOAGHD9f7_Yam2tP24hn599fU=/958x596/uploads/media/2021/11/24/lucky-el-perro-pizza-foto.jpg" width="10%" height="10%"> |
     <table>
         <tr>
             <th width="25%">Nombre</th>
@@ -44,17 +39,17 @@ Extras:
         <tr>
             <td>Spanky</td>
             <td>2010-11-03</td>
-            <td><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"></td>
+            <td><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="20%"></td>
         </tr>
         <tr>
             <td>Chelsy</td>
             <td>2019-09-04</td>
-            <td><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"></td>
+            <td><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="20%"></td>
         </tr>
         <tr>
             <td>Pizza dog</td>
             <td>2020-12-31</td>
-            <td><img style="border-radius: 100%;" src="https://images.chicmagazine.com.mx/lpiOAGHD9f7_Yam2tP24hn599fU=/958x596/uploads/media/2021/11/24/lucky-el-perro-pizza-foto.jpg" width="10%"></td>
+            <td><img style="border-radius: 100%;" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/129bb9da-6afa-4f1d-90b2-26cadf225e66/dctdwqr-2765230b-4382-4294-8be9-a8b373f97f09.png/v1/fill/w_1280,h_1280,strp/lucky_the_pizza_dog_by_hazel_dog_dctdwqr-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzEyOWJiOWRhLTZhZmEtNGYxZC05MGIyLTI2Y2FkZjIyNWU2NlwvZGN0ZHdxci0yNzY1MjMwYi00MzgyLTQyOTQtOGJlOS1hOGIzNzNmOTdmMDkucG5nIiwiaGVpZ2h0IjoiPD0xMjgwIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uud2F0ZXJtYXJrIl0sIndtayI6eyJwYXRoIjoiXC93bVwvMTI5YmI5ZGEtNmFmYS00ZjFkLTkwYjItMjZjYWRmMjI1ZTY2XC9oYXplbC1kb2ctNC5wbmciLCJvcGFjaXR5Ijo5NSwicHJvcG9ydGlvbnMiOjAuNDUsImdyYXZpdHkiOiJjZW50ZXIifX0.MxPgQqyxd0nyIo-9KavOHkCuNFmBU0CNdvt11aMLd5E" width="20%"></td>
         </tr>
     </table>
 1. Validar que los campos `name` y `birthday` del formulario "Añadir mascota" sean obligatorios utilizando javascript
