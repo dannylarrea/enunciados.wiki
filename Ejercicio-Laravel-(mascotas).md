@@ -32,9 +32,10 @@ Extras:
 
     | Nombre | Nacimiento | Foto identificativa |
     | - | - | - |
-    | Spanky  | 2010-11-03  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="5%"> |
-    | Mishifu  | 2020-09-01  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="5%"> |
-    | Kira  | 2005-01-29  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="5%"> |
+    | Spanky  | 2010-11-03  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"> |
+    | Mishifu  | 2020-09-01  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="10%"> |
+    | Pizza dog  | 2005-01-29  | <img src="https://images.chicmagazine.com.mx/lpiOAGHD9f7_Yam2tP24hn599fU=/958x596/uploads/media/2021/11/24/lucky-el-perro-pizza-foto.jpg" width="10%" height="10%"> |
+
 
 
 1. Validar que los campos `name` y `birthday` del formulario "Añadir mascota" sean obligatorios utilizando javascript
