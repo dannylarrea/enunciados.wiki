@@ -20,8 +20,12 @@ Desarrollo (de manera individual):
     - birthday (DATE)
     - photo (VARCHAR 255) -> nullable
 
-1. Generar un seeder de dog -> 25 registros
+1. Generar un seeder de dog -> 25 registros: el campo `birthday` puede ser la misma fecha y el campo `photo` estar vacío
 
 1. Rutas, vistas y lógica en controladores
 
    <p><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/petsexercise_laravel.png" width="50%"></p>
+
+Extras:
+
+1. Validar que los campos `name` y `birthday` del formulario "Añadir mascota" sean obligatorios utilizando javascript
