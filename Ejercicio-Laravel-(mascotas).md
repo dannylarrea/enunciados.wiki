@@ -28,8 +28,10 @@ Desarrollo (de manera individual):
 
 Extras:
 
-1. Si una mascota no tiene `photo` se ha de mostrar una por defecto, por ejemplo:
+1. Si una mascota no tiene `photo` se ha de mostrar una imagen por defecto, por ejemplo:
 
-   Spanky 2010-11-03 <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/petsexercise_laravel.png" width="20%">
+    | Nombre | Nacimiento | Foto identificativa |
+    | - | - | - |
+    | Spanky  | 2010-11-03  | <img src="https://github.com/dannylarrea/enunciados/blob/main/resources/paw-solid.svg" width="20%"> |
 
 1. Validar que los campos `name` y `birthday` del formulario "Añadir mascota" sean obligatorios utilizando javascript
