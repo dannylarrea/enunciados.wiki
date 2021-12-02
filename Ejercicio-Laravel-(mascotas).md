@@ -32,8 +32,8 @@ Extras:
 
     <table>
         <tr>
-            <th width="25%">Nombre</th>
-            <th width="25%">Nacimiento</th>
+            <th width="20%">Nombre</th>
+            <th width="20%">Nacimiento</th>
             <th width="20%">Foto</th>
         </tr>
         <tr>
