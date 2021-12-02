@@ -3,8 +3,14 @@ Temas:
 - Seeding
 - **CR**U**D**
 - File Uploads
+- **Estilos css**
 
-De manera individual:
+  Para utilizar una hoja de estilos css esta se debe de ubicar dentro de la ruta `public/css/styles.css` y se debe de llamar desde el `fichero.blade.php` de la siguiente forma:
+  ```html
+  <link rel="stylesheet" type="text/css" href="{{asset('css/styles.css')}}">
+  ```
+
+Desarrollo (de manera individual):
 
 1. Se ha de crear manualmente la base de datos `laravel_pets` y utilizar **migraciones** para generar la siguiente tabla: 
 
@@ -18,5 +24,4 @@ De manera individual:
 
 1. Rutas, vistas y lógica en controladores
 
-![pets](https://github.com/dannylarrea/enunciados/blob/main/resources/petsexercise_laravel.png)
-
+   <p><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/petsexercise_laravel.png" width="50%"></p>
