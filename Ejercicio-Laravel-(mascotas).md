@@ -3,7 +3,7 @@ Temas:
 - Seeding
 - **CR**U**D**
 - File Uploads
-- **Estilos css**
+- Estilos css:
 
   Para utilizar una hoja de estilos css esta se debe de ubicar dentro de la ruta `public/css/styles.css` y se debe de llamar desde el `fichero.blade.php` de la siguiente forma:
   ```html
