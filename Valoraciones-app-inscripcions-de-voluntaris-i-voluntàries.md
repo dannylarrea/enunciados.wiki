@@ -58,7 +58,7 @@ Pag: https://abpdm.000webhostapp.com/view/inicio.php
 
 **Marc O. + Miguel**
 
-todoinscripciones.infinityfreeapp.com
+[todoinscripciones.infinityfreeapp.com](todoinscripciones.infinityfreeapp.com)
 
 * marcortiz@gmail.com - qwe12345
 * miguelgras@gmail.com - qwe12345
