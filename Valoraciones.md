@@ -4,8 +4,9 @@ El enlace al hosting + un usuario administrador para realizar pruebas
 
 **Juan Carlos Gundín, Laura Fernández**
 Pagina web: https://appmunicipallaurajuanca.000webhostapp.com/
-Usuario: `Admin@gmail.com`
-Contraseña: `qweQWE123`
+
+* Usuario: `Admin@gmail.com`
+* Contraseña: `qweQWE123`
 ----
 Raul Garcia - Ivan Aguinaga
 Hosting: https://actividadesbarcelonaraul.000webhostapp.com/
