@@ -1,0 +1,42 @@
+ABP: Inscripcions de voluntaris i voluntàries
+
+El enlace al hosting + un usuario administrador para realizar pruebas
+
+**Juan Carlos Gundín, Laura Fernández**
+Pagina web: https://appmunicipallaurajuanca.000webhostapp.com/
+Usuario: `Admin@gmail.com`
+Contraseña: `qweQWE123`
+----
+Raul Garcia - Ivan Aguinaga
+Hosting: https://actividadesbarcelonaraul.000webhostapp.com/
+github: https://github.com/RaulGarcia69/Aplicacion-ayuntamiento
+admin1@gmail.com 1234
+----
+Xavier Gómez Gallego - David Álvarez Rodriguez
+Enlace Hosting: https://appbarcelona.000webhostapp.com/
+Usuarios:
+xavi@admin.com
+david@admin.com
+Contraseña:
+1234
+----
+Alfredo & Gerard
+https://morfeo21.000webhostapp.com/
+user admin -> blum@fje.edu
+user raso -> gomez@fje.edu
+----
+Diego + Cristian
+Hosting: https://eventossolidarios.000webhostapp.com/view/menu.php
+EMAIL  -  dannylarrea@gmail.com / PASS  -  1234
+EMAIL  -  admin@gmail.com / PASS  -  1234
+----
+Isaac + Raúl S.
+https://rssisaac.000webhostapp.com/view/inicio.php#
+admin@admin.com   1234   ---->SUPERUSER
+asd@asd.com     1234  ----->responsable
+----
+Daniel + Marc D.
+Pag: https://abpdm.000webhostapp.com/view/inicio.php
+Admin: druano@admin.com
+Pwd: qweQWE123
+----
