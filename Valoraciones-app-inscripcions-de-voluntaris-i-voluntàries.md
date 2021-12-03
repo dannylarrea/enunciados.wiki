@@ -55,3 +55,10 @@ Pag: https://abpdm.000webhostapp.com/view/inicio.php
 * Pwd: `qweQWE123`
 
 ----
+
+**Marc O. + Miguel**
+
+todoinscripciones.infinityfreeapp.com
+
+* marcortiz@gmail.com - qwe12345
+* miguelgras@gmail.com - qwe12345
