@@ -11,7 +11,8 @@
 **Exercicis:**
 
 1. Donada una frase, comptar el nombre d’aparicions del caràcter a.
-1. Donada una frase i un caràcter, comptar el nombre d’aparicions de la lletra demanada.
+
+2. Donada una frase i un caràcter, comptar el nombre d’aparicions de la lletra demanada.
     ```
     // exemple de sortida
     Dame una frase: danny larrea
@@ -19,11 +20,11 @@
     r aparece 2 veces
     ```
 
-1. Donada una frase, comptar el nombre de caràcters que hi apareixen des del principi.
+3. Donada una frase, comptar el nombre de caràcters que hi apareixen des del principi.
 
-1. Donada una frase, comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
+4. Donada una frase, comptar el nombre de caràcters que hi apareixen a partir d'un caràcter donat.
 
-1. Donada una frase, demanar a l’usuari un nombre (1 o 2) corresponent a una acció a realitzar:
+5. Donada una frase, demanar a l’usuari un nombre (1 o 2) corresponent a una acció a realitzar:
 
    ```
    1. comptar el nombre de caràcters que hi apareixen des del principi.
@@ -32,18 +33,19 @@
 
    Si l'usuari introdueix un nombre diferent d'1 o 2 el programa ha de tornar a demanar un nombre fins que l'usuari introdueixi una de les dues opcions.
 
-1. Donada una frase, comptar el nombre de vocals que hi apareixen.
-1. Donada una frase, dir quina és la primera vocal que hi apareix.
+6. Donada una frase, comptar el nombre de vocals que hi apareixen.
 
-1. Donada una sèrie d’enters acabada en 0, calcular la seva mitjana aritmètica.
+6. Donada una frase, dir quina és la primera vocal que hi apareix.
 
-1. Realitzar un algorisme que calculi els divisors d’un nombre donat.
+8. Donada una sèrie d’enters acabada en 0, calcular la seva mitjana aritmètica.
 
-1. Escriure un algorisme que determini si un nombre enter positiu és primer o no. Si no es enter positiu el programa tornarà a demanar el nombre.
+9. Realitzar un algorisme que calculi els divisors d’un nombre donat.
+
+10. Escriure un algorisme que determini si un nombre enter positiu és primer o no. Si no es enter positiu el programa tornarà a demanar el nombre.
 
 ----
 
-- **Validació 1:** 
+- **test 1:** 
   Donada una frase i una posició comptar el nombre de vocals que hi apareixen a partir de la posició donada. Si la posició no existeix, s'ha de demanar una altra posició fins que la posició existeixi.
 
     ```
@@ -98,7 +100,7 @@
 
 18. Donada una xifra entera, representar-la en nombres romans.
 
-[Funcions](https://www.w3schools.com/python/python_functions.asp)
+**[Funcions](https://www.w3schools.com/python/python_functions.asp)**
 
 19. Fer l'exercici 17 utilitzant una funció anomenada irreal
 
