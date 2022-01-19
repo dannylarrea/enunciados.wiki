@@ -98,8 +98,10 @@
 
 18. Donada una xifra entera, representar-la en nombres romans.
 
-19. Fer l'exercici 17 utilitzant [funcions](https://www.w3schools.com/python/python_functions.asp)
+[Funcions](https://www.w3schools.com/python/python_functions.asp)
 
-20. Fer l'exercici 18 utilitzant funcions
+19. Fer l'exercici 17 utilitzant una funció anomenada irreal
+
+20. Fer l'exercici 18 utilitzant una funció anomenada numRoma
 
 ...
