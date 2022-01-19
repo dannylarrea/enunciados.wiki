@@ -43,6 +43,33 @@
 
 ----
 
+- **Validació 1:** 
+  Donada una frase i una posició comptar el nombre de vocals que hi apareixen a partir de la posició donada. Si la posició no existeix, s'ha de demanar una altra posició fins que la posició existeixi.
+
+    ```
+    Dame una frase:
+    Esta es la frase de ejemplo
+
+    Dame una posición:
+    5
+
+    Hay 8 vocales
+    ```
+
+    ```
+    Dame una frase:
+    Esta es la frase de ejemplo
+
+    Dame una posición:
+    35
+
+    No existe, dame otra posición:
+    7
+
+    Hay 7 vocales
+    ```
+----
+
 11. Donada una frase, determinar si té més lletres b que c.
 
 12. Donada una frase, comptar el nombre de paraules que comencen per a.
@@ -65,5 +92,14 @@
     **opció d**. quin % de paraules que tenen tres o més lletres comencen en `a`
 
     **opció e.** totes les paraules de longitud 3
+
+
+17. Direm que un nombre és irreal si totes les seves xifres estan en ordre ascendent. Dissenyeu una funció que comprovi si un nombre N és irreal.
+
+18. Donada una xifra entera, representar-la en nombres romans.
+
+19. Fer l'exercici 17 utilitzant [funcions](https://www.w3schools.com/python/python_functions.asp)
+
+20. Fer l'exercici 18 utilitzant funcions
 
 ...
