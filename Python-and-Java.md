@@ -56,14 +56,14 @@
 
 16. Mitjançant una frase donada, implementar un menú que permeti a l'usuari saber:
 
-   **opció a**. quantes paraules de longitud mínima hi ha
+    **opció a**. quantes paraules de longitud mínima hi ha
 
-   **opció b**. quina és la longitud mitjana de les paraules
+    **opció b**. quina és la longitud mitjana de les paraules
 
-   **opció c**. quin % de paraules que comencen en `a` tenen tres o més lletres
+    **opció c**. quin % de paraules que comencen en `a` tenen tres o més lletres
 
-   **opció d**. quin % de paraules que tenen tres o més lletres comencen en `a`
+    **opció d**. quin % de paraules que tenen tres o més lletres comencen en `a`
 
-   **opció e.** totes les paraules de longitud 3
+    **opció e.** totes les paraules de longitud 3
 
 ...
