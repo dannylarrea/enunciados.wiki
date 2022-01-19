@@ -43,18 +43,18 @@
 
 ----
 
-1. Donada una frase, determinar si té més lletres b que c.
+11. Donada una frase, determinar si té més lletres b que c.
 
-1. Donada una frase, comptar el nombre de paraules que comencen per a.
+12. Donada una frase, comptar el nombre de paraules que comencen per a.
 
-1. Donada una sèrie d’enters acabada en 0, decidir si un valor donat pertany o no a la seqüència.
+13. Donada una sèrie d’enters acabada en 0, decidir si un valor donat pertany o no a la seqüència.
 
-1. Donada una frase, comptar el nombre de paraules. Una paraula està separada de les altres per un o més blancs.
+14. Donada una frase, comptar el nombre de paraules. Una paraula està separada de les altres per un o més blancs.
 
-1. Donada una frase, eliminar-ne els espais en blanc inútils. Un blanc no és necessari quan va davant d'un altre o bé es troba al principi o al final de la frase.
+15. Donada una frase, eliminar-ne els espais en blanc inútils. Un blanc no és necessari quan va davant d'un altre o bé es troba al principi o al final de la frase.
 
 
-1. Mitjançant una frase donada, implementar un menú que permeti a l'usuari saber:
+16. Mitjançant una frase donada, implementar un menú que permeti a l'usuari saber:
 
    **opció a**. quantes paraules de longitud mínima hi ha
 
