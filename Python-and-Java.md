@@ -46,7 +46,7 @@
 ----
 
 - **test 1:** 
-  Donada una frase i una posició comptar el nombre de vocals que hi apareixen a partir de la posició donada. Si la posició no existeix, s'ha de demanar una altra posició fins que la posició existeixi.
+  Donada una frase i una posició comptar el nombre de vocals que hi apareixen a partir de la posició donada (la posició donada no està inclosa). Si la posició no existeix, s'ha de demanar una altra posició fins que la posició existeixi.
 
     ```
     Dame una frase:
