@@ -2,7 +2,8 @@
 
 **Recursos:**
 
-- Python Tutorial w3schools: https://www.w3schools.com/python/default.asp
+- Python Tutorial w3schools:
+  - https://www.w3schools.com/python/default.asp
   - https://colab.research.google.com/
   - VSC (extensión [Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap), Jupyter)
   - https://www.kaggle.com/competitions
