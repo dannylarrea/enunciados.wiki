@@ -1,17 +1,17 @@
-La vista obligatoriamente ha de tener el token `@csrf` y el enlace al fichero javascript `ajax.js`:
-```html
-<meta name="csrf-token" id="token" content="{{ csrf_token() }}">
-<script src="js/ajax.js"></script>
-```
+**Fichero vista:**
 
-En lugar de utilizar ~`{{method_field('METHOD')}}`~ se ha de utilizar: 
-```html
-<input type="hidden" name="_method" value="METHOD" id="...">
-```
+- Obligatoriamente ha de tener el token `@csrf` y el enlace al fichero javascript `ajax.js`:
+  ```html
+  <meta name="csrf-token" id="token" content="{{ csrf_token() }}">
+  <script src="js/ajax.js"></script>
+  ```
 
+- En lugar de utilizar ~`{{method_field('METHOD')}}`~ se ha de utilizar: 
+  ```html
+  <input type="hidden" name="_method" value="METHOD" id="...">
+  ```
 
-
-ajax.js
+**ajax.js**
 ```JS
 function objetoAjax() {
     var xmlhttp = false;
@@ -56,7 +56,8 @@ function name(params) {
 }
 ```
 
-ObjetoController.php
+**ObjetoController.php**
+Ha de devover un JSON
 ```php
 return response()->json(array('resultado'=> 'OK'));
 return response()->json(array('resultado'=> 'NOK: '.$th->getMessage()));
