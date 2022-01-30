@@ -57,6 +57,7 @@ function name(params) {
 ```
 
 **ObjetoController.php**
+
 Ha de devover un JSON
 ```php
 return response()->json(array('resultado'=> 'OK'));
