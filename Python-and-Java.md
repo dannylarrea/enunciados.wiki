@@ -103,8 +103,10 @@
 
 **[Funcions](https://www.w3schools.com/python/python_functions.asp)**
 
-19. Fer l'exercici 17 utilitzant una funció anomenada irreal
+19. Fer l'exercici 17 utilitzant una funció anomenada `irreal`
 
-20. Fer l'exercici 18 utilitzant una funció anomenada numRoma
+20. Fer l'exercici 18 utilitzant una funció anomenada `numRoma`
 
 ...
+
+→ Lunes 21 de feb. validación de los 20 primeros ejercicios.
