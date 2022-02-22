@@ -1,5 +1,3 @@
-<p align="center"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/phyton.png" width="40%"><img src="https://github.com/dannylarrea/enunciados/blob/main/resources/java.jpeg" width="40%"></p>
-
 **Recursos:**
 
 - Python Tutorial w3schools:
@@ -7,7 +5,6 @@
   - https://colab.research.google.com/
   - VSC (extensión [Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap), Jupyter)
   - https://www.kaggle.com/competitions
-- Java Tutorial w3schools: https://www.w3schools.com/java/default.asp
 
 **Exercicis:**
 
