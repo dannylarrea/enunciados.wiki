@@ -104,6 +104,11 @@
 
 20. Fer l'exercici 18 utilitzant una funció anomenada `numRoma`
 
+----
+
+21. Escriure una funció que transformi un nombre decimal en binari i una altra que transformi un nombre binari en decimal.
+
+22. 
+
 ...
 
-→ Lunes 21 de feb. validación de los 20 primeros ejercicios.
