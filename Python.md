@@ -107,8 +107,6 @@
 
 21. Escriure una funció que transformi un nombre decimal en binari i una altra que transformi un nombre binari en decimal.
 
-22. 
-
 **[Classes and Objects](https://www.w3schools.com/python/python_classes.asp)**
 
 23. A partir del següent codi:
@@ -127,7 +125,7 @@ p1.hello()
 
 ```
 
-Afegir el DNI com a atribut de la classe `Person` i dues funcions `identify` i `born` que mostri per pantalla `My identification is *dni*` i `I was given life in this world on *data*`. Fer els canvis respectius al constructor.
+Afegir el `dni` com a atribut de la classe `Person` i dues funcions `identify` i `born` que mostri per pantalla `My identification is *dni*` i `I was given life in this world on *data*` respectivament. Fer els canvis respectius al constructor.
 
 ...
 
