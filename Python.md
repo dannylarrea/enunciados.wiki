@@ -108,23 +108,8 @@
 
 **[Classes and Objects](https://www.w3schools.com/python/python_classes.asp)**
 
-23. A partir del següent codi:
+22. A partir del següent codi:
 
-```python
-class Person:
-  def __init__(self, name, age):
-    self.name = name
-    self.age = age
-
-  def hello(self):
-    print("Hello my name is " + self.name)
-
-p1 = Person("John", 36)
-p1.hello()
-
-```
-
-Afegir l’atribut `dni` a la classe `Person` i dues funcions `identify` i `born` que mostri per pantalla `My identification is *dni*` i `I was given life in this world on *data*` respectivament. Fer els canvis respectius al constructor.
 
 ...
 
