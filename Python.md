@@ -104,12 +104,28 @@
 
 20. Fer l'exercici 18 utilitzant una funció anomenada `numRoma`
 
-21. Escriure una funció que transformi un nombre decimal en binari i una altra que transformi un nombre binari en decimal, les funcions han de retornar un nombre. L’aplicació demanarà un nombre (decimal o binari) i mostrarà un menú amb les dues opcions.
+
+21. Escriure una funció que transformi un nombre decimal en binari i una altra que transformi un nombre binari en decimal.
 
 **[Classes and Objects](https://www.w3schools.com/python/python_classes.asp)**
 
-22. A partir del següent codi:
+23. A partir del següent codi:
 
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def hello(self):
+    print("Hello my name is " + self.name)
+
+p1 = Person("John", 36)
+p1.hello()
+
+```
+
+Afegir el `dni` com a atribut de la classe `Person` i dues funcions `identify` i `born` que mostri per pantalla `My identification is *dni*` i `I was given life in this world on *data*` respectivament. Fer els canvis respectius al constructor.
 
 ...
 
