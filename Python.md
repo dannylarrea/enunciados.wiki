@@ -128,5 +128,17 @@
 
     Afegir l’atribut `dni` a la classe `Person` i dues funcions `identify` i `born` que mostri per pantalla `My identification is *dni*` i `I was given life in this world on *data*` respectivament. Fer els canvis respectius al constructor.
 
+24. Fes una classe anomenada `Password` tal que:
+    - Tingui els atributs `longitud` i `contrasenya`. Per defecte, la longitud serà de 8.
+    - Els constructors seran els següent:
+       - Un constructor per defecte.
+       - Un constructor amb la longitud que nosaltres li passem. Aquest constructor generarà una contrasenya aleatòria amb aquesta longitud.
+    - Els mètodes ha implementar seran:
+       - `esFort()`: retorna un booleà si és fort o no, perquè sigui fort ha de tenir almenys 2 majúscules, almenys 1 minúscula i com a mínim 5 nombres.
+       - `generarPassword()`: genera la contrasenya de l'objecte amb la longitud que tingui.
+       - Mètode `get` per a contrasenya i longitud.
+       - Mètode `set` per a longitud.
+     - Afegeix tot el necesari per probar la classe `Password`.
+
 ...
 
