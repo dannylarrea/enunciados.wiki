@@ -131,14 +131,16 @@
 24. Fes una classe anomenada `Password` tal que:
     - Tingui els atributs `longitud` i `contrasenya`. Per defecte, la longitud serà de 8.
     - Els constructors seran els següents:
-       - Un constructor per defecte.
+       - Un constructor amb el password que nosaltres li passem. Aquest constructor assignarà la longitud pertinent.
        - Un constructor amb la longitud que nosaltres li passem. Aquest constructor generarà una contrasenya aleatòria amb aquesta longitud.
     - Tingui els mètodes:
        - `esFort()`: retorna un booleà si és fort o no, perquè sigui fort ha de tenir almenys 2 majúscules, almenys 1 minúscula i com a mínim 5 nombres.
        - `generarPassword()`: genera la contrasenya de l'objecte amb la longitud que tingui.
        - Mètode `get` per a contrasenya i longitud.
        - Mètode `set` per a longitud.
-     - Afegeix tot el necessari per testejar la classe `Password`.
+    
+    Afegeix tot el necessari per testejar la classe 'Password': crea passwords en bucle, amb i sense mida específica, i guarda'ls dintre d'un array, per últim itera l'array i mostra si les contrasenyes generades o introduïdes són fortes o no.
+
 
 ...
 
