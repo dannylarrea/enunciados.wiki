@@ -108,7 +108,9 @@
 
 **[Classes and Objects](https://www.w3schools.com/python/python_classes.asp)**
 
-22. A partir del següent codi:
+22. Realitzar [el problema 153](https://www.aceptaelreto.com/problem/statement.php?id=153) mitjançant una funció anomenada horaReal que tingui com a variable d'entrada una hora llegida.
+
+23. A partir del següent codi:
 
     ```python
     class Person:
