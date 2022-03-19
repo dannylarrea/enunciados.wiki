@@ -1,0 +1,25 @@
+**REPOSITORIOS UF5A5:**
+
+* https://github.com/Alvareeez/A5-reglas
+* https://github.com/JoanBecerril/A5-reglas
+* https://github.com/Ikercarmona/A5-ReglasCSSairpods
+* https://github.com/Marcolo24/A5-reglas
+* https://github.com/lucalm2004/A5-reglas
+* https://github.com/mxrcxsmm/A5-reglas
+* https://github.com/AngelMartinezVillahermosa/A5-reglas
+* https://github.com/SergiMasip/A5-a-a
+* https://github.com/ChristianMonrabal/A5--Reglas-CSS
+* https://github.com/pol-mrk/A5-reglas
+* https://github.com/MarcRC23/A5-reglas
+* https://github.com/JeanPaul89/A5-ReglasCSS
+* https://github.com/Torraselpere/A5-reglas
+* https://github.com/MRchupyto/A5-weed
+* https://github.com/ikerlunacruz/A5-reglas
+* https://github.com/OriolGodoy/A5-reglas
+* https://github.com/DavidHompaneraCampos/A5-ReglasCSS
+* https://github.com/estudiantejota/A5-reglascss
+* https://github.com/AdrianHerraez/A5-reglas
+* https://github.com/AntoniooCortes/A5-reglas
+* https://github.com/AlejandroGarciaDorado/A5-Reglas
+* https://github.com/Davidgr04/A5-reglas
+* https://github.com/OscarGL39/A5-Reglas-CSS
