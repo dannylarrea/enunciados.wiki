@@ -16,7 +16,9 @@
 * https://github.com/MarcRC23/A5-reglas
 * https://github.com/JeanPaul89/A5-ReglasCSS
 * https://github.com/Torraselpere/A5-reglas
+* https://github.com/AlbertRaluy/A5-reglas
 * https://github.com/MRchupyto/A5-weed
+* https://github.com/Marioto33/A5-Reglas
 * https://github.com/ikerlunacruz/A5-reglas
 * https://github.com/OriolGodoy/A5-reglas
 * https://github.com/DavidHompaneraCampos/A5-ReglasCSS
