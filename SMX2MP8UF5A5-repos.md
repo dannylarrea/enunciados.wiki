@@ -1,6 +1,9 @@
 **REPOSITORIOS UF5A5:**
 
 * https://github.com/Alvareeez/A5-reglas
+* https://github.com/RafaelGFDR/A5-reglas
+* https://github.com/AdrianVazquezPascuas/A5-reglas
+* https://github.com/danielfont-z/A5-reglas
 * https://github.com/JoanBecerril/A5-reglas
 * https://github.com/Ikercarmona/A5-ReglasCSSairpods
 * https://github.com/Marcolo24/A5-reglas
