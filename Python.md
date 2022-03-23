@@ -144,9 +144,7 @@
 
 25. **La Ruleta Rusa**
 
-    Los jugadores han de utilizar un revolver con un sola bala en el tambor
-
-    Las clases a hacer son:
+    Los jugadores han de utilizar un revolver con un sola bala en el tambor. Las clases a hacer son:
 
     **Pistola**:
     - Atributos:
