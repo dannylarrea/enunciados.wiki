@@ -151,7 +151,7 @@
         - posición actual (posición del tambor donde se lanza el disparo)
         - posición bala (la posición del tambor donde se encuentra la bala)
     
-      **Indicación:** Estas dos posiciones, se generaran aleatoriamente.
+      **Indicación:** Estas dos posiciones, se generarán aleatoriamente.
 
     - Funciones:
         - disparar(): devuelve `true` si la bala coincide con la posición actual
@@ -161,13 +161,14 @@
     **Jugador:**
     - Atributos:
         - id (representa el número del jugador, empieza en 1)
+        - nombre (atributo opcional)
         - vivo (indica si el jugador está vivo o no!)
     - Funciones:
         - disparar(Pistola pistola): el jugador se apunta y se dispara, si la bala se dispara, el jugador muere.
     
     **Juego:**
     - Atributos:
-        - Jugadores (este atributo es una lista con jugadores)
+        - Jugadores (este atributo es una lista de objetos)
         - Pistola (este atributo es un objeto)
     - Funciones:
         - finJuego(): cuando un jugador muere, devuelve `true`
@@ -180,8 +181,9 @@
             ...
             ```
 
-    **Indicaciones:** El número de jugadores será decidido por el usuario, pero debe ser entre 1 y 6. Si no está en este rango, por defecto será 6.
+    **Indicaciones:**
+    1. El número de jugadores será decidido por el usuario, pero debe ser entre 1 y 6. Si no está en este rango, por defecto será 6.
 
-    En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala  el jugador muere y el juego termina.
+    2. En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere y el juego termina.
 
-    Aunque no se haya comentado, recuerda hacer todo lo necesario para probar la clase.
+    3. Aunque no se haya comentado, recuerda hacer todo lo necesario para probar el programa.
