@@ -187,3 +187,5 @@
     - En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere y el juego termina.
 
     - Aunque no se haya comentado, recuerda hacer todo lo necesario para probar el programa.
+
+26. [Pescamina (buscamina)](https://drive.google.com/file/d/1YtwRfhrdkxwrLDSeZggWy_XhGi14XHvw/view?usp=sharing)
