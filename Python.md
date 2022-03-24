@@ -182,8 +182,8 @@
             ```
 
     **Indicaciones:**
-    1. El número de jugadores será decidido por el usuario, pero debe ser entre 1 y 6. Si no está en este rango, por defecto será 6.
+    - El número de jugadores será decidido por el usuario, pero debe ser entre 1 y 6. Si no está en este rango, por defecto será 6.
 
-    2. En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere y el juego termina.
+    - En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere y el juego termina.
 
-    3. Aunque no se haya comentado, recuerda hacer todo lo necesario para probar el programa.
+    - Aunque no se haya comentado, recuerda hacer todo lo necesario para probar el programa.
