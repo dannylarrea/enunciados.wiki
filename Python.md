@@ -151,67 +151,107 @@
         - posición actual (posición del tambor donde se lanza el disparo)
         - posición bala (la posición del tambor donde se encuentra la bala)
     
-      **Indicación:** Estas dos posiciones, se generarán aleatoriamente.
+      **Indicación:** Estas dos posiciones, se generarán aleatoriamente (los valores pueden ser del 1 al 6).
 
     - Funciones:
-        - disparar(): devuelve `true` si la bala coincide con la posición actual
-        - siguienteBala(): cambia a la siguiente posición del tambor
-        - toString(): muestra información del revolver (posición actual y donde está la bala)
+        - `disparar()`: compara la posición actual con la posición de la bala, devuelve `True` si la bala coincide con la posición actual o `False` en caso contrario. Después de comprobar la posición y antes de devolver `True` o `False` ha de llamar a la función siguienteBala().
+        - `siguienteBala()`: cambia a la siguiente posición del tambor (si la posición actual es 6 cambiará a 1)
+        - `toString()`: muestra información del revolver (posición actual y donde está la bala)
 
-        ```python
-        # coding=utf-8
-        import random
 
-        class Pistola:
-            def __init__(self):
-                self.posActual = random.randint(1, 6)
-                self.posBala = random.randint(1, 6)
+    **Clase Pistola**:
+    ```python
+    # coding=utf-8
+    import random
 
-            def disparar(self):
-                if self.posActual==self.posBala:
-                    return True
-                else:
-                    return False
+    class Pistola:
+        def __init__(self):
+            self.posActual = random.randint(1, 6)
+            self.posBala = random.randint(1, 6)
 
-            def siguienteBala(self):
+        def disparar(self):
+            if self.posActual==self.posBala:
+                self.siguienteBala()
+                return True
+            else:
+                self.siguienteBala()
+                return False
+
+        def siguienteBala(self):
+            if self.posActual==6:
+                self.posActual=1
+            else:
                 self.posActual=self.posActual+1
-            
-            def toString(self):
-                print("Posición actual: " +str(self.posActual))
-                print("Posición bala: " +str(self.posBala))
-
-        """ Antes de continuar probamos que la clase hecha funciona. """
-        pi=Pistola()
-        pi.toString()
-
-        ```    
+        
+        def toString(self):
+            print("Posición actual: " +str(self.posActual))
+            print("Posición bala: " +str(self.posBala))
+    ```    
     **Jugador:**
     - Atributos:
         - id (representa el número del jugador, empieza en 1)
         - nombre (atributo opcional)
         - vivo (indica si el jugador está vivo o no!)
     - Funciones:
-        - disparar(Pistola pistola): el jugador se apunta y se dispara, si la bala se dispara, el jugador muere.
+        - `disparar(pistola)`: el jugador se apunta y se dispara, si la bala se dispara, el jugador muere.
     
     **Juego:**
     - Atributos:
         - Jugadores (este atributo es una lista de objetos)
         - Pistola (este atributo es un objeto)
     - Funciones:
-        - finJuego(): cuando un jugador muere, devuelve `true`
-        - ronda(): cada jugador se apunta y se dispara, se mostrará el estado de la partida
-        
+        - `finJuego()`: cuando un jugador muere, devuelve `true`
+        - `ronda()`: cada jugador se apunta y se dispara, si después del disparo sigue vivo se mostrará `"El jugador **** NO ha muerto en esa ronda."`, si muere se mostrará `"El jugador **** ha muerto en esa ronda."`. Cuando acabe de mostrar el estado de cada jugador mostrará el estado de la partida llamando a la función finJuego().
+
             ```
-            // Ejemplo de salida por pantalla
-            El jugador se dispara
-            El jugador no ha muerto en esa ronda
-            ...
+            // Ejemplo 1:
+            Número de jugadores: 3
+            Introduce el nombre del jugador: danny
+            Introduce el nombre del jugador: xavi
+            Introduce el nombre del jugador: diego
+            Posición actual: 3
+            Posición bala: 3
+            El jugador se dispara. 
+            El jugador danny ha muerto en esa ronda.
+            Posición actual: 4
+            Posición bala: 3
+            El jugador se dispara. 
+            El jugador xavi no ha muerto en esa ronda.
+            Posición actual: 5
+            Posición bala: 3
+            El jugador se dispara. 
+            El jugador diego no ha muerto en esa ronda.
+            -> Estado de la partida: el juego ha acabado... 
+
+
+            // Ejemplo 2:
+            Número de jugadores: 2
+            Introduce el nombre del jugador: miguel
+            Introduce el nombre del jugador: david
+            Posición actual: 1
+            Posición bala: 2
+            El jugador se dispara. 
+            El jugador miguel no ha muerto en esa ronda.
+            Posición actual: 2
+            Posición bala: 2
+            El jugador se dispara. 
+            El jugador david ha muerto en esa ronda.
+            -> Estado de la partida: el juego ha acabado... 
+
+            // Ejemplo 3:
+            Número de jugadores: 1
+            Introduce el nombre del jugador: laura
+            Posición actual: 2
+            Posición bala: 5
+            El jugador se dispara. 
+            El jugador laura no ha muerto en esa ronda.
+            -> Estado de la partida: el juego NO ha acabado!
             ```
 
     **Indicaciones:**
     - El número de jugadores será decidido por el usuario, pero debe ser entre 1 y 6. Si no está en este rango, por defecto será 6.
 
-    - En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere y el juego termina.
+    - En cada turno uno de los jugadores, dispara el revólver, si este tiene la bala el jugador muere. Al final de la ronda se mostrará el estado de la partida.
 
     - Aunque no se haya comentado, recuerda hacer todo lo necesario para probar el programa.
 
