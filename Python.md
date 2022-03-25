@@ -157,7 +157,34 @@
         - disparar(): devuelve `true` si la bala coincide con la posición actual
         - siguienteBala(): cambia a la siguiente posición del tambor
         - toString(): muestra información del revolver (posición actual y donde está la bala)
-    
+
+        ```python
+        # coding=utf-8
+        import random
+
+        class Pistola:
+            def __init__(self):
+                self.posActual = random.randint(1, 6)
+                self.posBala = random.randint(1, 6)
+
+            def disparar(self):
+                if self.posActual==self.posBala:
+                    return True
+                else:
+                    return False
+
+            def siguienteBala(self):
+                self.posActual=self.posActual+1
+            
+            def toString(self):
+                print("Posición actual: " +str(self.posActual))
+                print("Posición bala: " +str(self.posBala))
+
+        """ Antes de continuar probamos que la clase hecha funciona. """
+        pi=Pistola()
+        pi.toString()
+
+        ```    
     **Jugador:**
     - Atributos:
         - id (representa el número del jugador, empieza en 1)
